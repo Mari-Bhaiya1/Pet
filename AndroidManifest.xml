@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.digitalworld.pets">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Pets">
+        <activity
+            android:name=".UI.LoginSystem.SignupActivity"
+            android:theme="@style/Theme.Pets.NoActionBar" />
+
+        <activity
+            android:name=".UI.AddPetActivity"
+            android:label="Add Pet" />
+
+        <activity
+            android:name=".UI.Clinic.appointments.SetAppointmentActivity"
+            android:label="Set Appointment" />
+        <activity
+            android:name=".UI.LoginSystem.LoginActivity"
+            android:theme="@style/Theme.Pets.NoActionBar" />
+
+        <activity
+            android:name=".UI.Clinic.appointments.AllAppointmentsActivity"
+            android:label="Appointments" />
+        <activity
+            android:name=".UI.Clinic.Pets.AllPetsActivity"
+            android:label="Pets" />
+        <activity
+            android:name=".UI.Client.ClientPetsActivity"
+            android:label="Client" />
+        <activity
+            android:name=".UI.Clinic.Users.PetsActivity"
+            android:label="Client" />
+        <activity
+            android:name=".UI.Clinic.Users.AllUsersActivity"
+            android:label="Users" />
+        <activity
+            android:name=".UI.Clinic.Doctors.DoctorAppointmentsActivity"
+            android:label="Appointments" />
+        <activity
+            android:name=".UI.Clinic.Doctors.AllDoctorsActivity"
+            android:label="Doctors" />
+        <activity
+            android:name=".UI.Clinic.MainClinicActivity"
+            android:label="Clinic" />
+        <activity
+            android:name=".UI.AppointmentsActivity"
+            android:label="Appointments" />
+        <activity
+            android:name=".UI.Doctor.MainDoctorActivity"
+            android:label="Appointments" />
+        <activity
+            android:name=".UI.SplashActivity"
+            android:theme="@style/Theme.Pets.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
